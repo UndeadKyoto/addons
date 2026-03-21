@@ -1,0 +1,48 @@
+{
+	"format_version": "1.0.20",
+	"minecraft:npc_dialogue": {
+		"scenes": [
+			{
+				"scene_tag": "dk:vendedor_shop",
+				"npc_name": "Vendedor",
+				"text": "Bem-vindo à minha loja! Tenho ótimas ofertas para você.",
+				"buttons": [
+					{
+						"name": "text",
+						"text": "Ver ofertas"
+					},
+					{
+						"name": "text",
+						"text": "Tchau"
+					}
+				]
+			},
+			{
+				"scene_tag": "dk:vendedor_offer_tier1",
+				"npc_name": "Vendedor",
+				"text": "Estas são minhas melhores ofertas do momento:",
+				"buttons": [
+					{
+						"name": "text",
+						"text": "Comprar"
+					},
+					{
+						"name": "text",
+						"text": "Voltar"
+					}
+				]
+			},
+			{
+				"scene_tag": "dk:vendedor_thanks",
+				"npc_name": "Vendedor",
+				"text": "Obrigado pela compra! Volte sempre!",
+				"buttons": [
+					{
+						"name": "text",
+						"text": "Até logo"
+					}
+				]
+			}
+		]
+	}
+}

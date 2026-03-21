@@ -1,0 +1,74 @@
+{
+	"tiers": [
+		{
+			"tier": 0,
+			"trades": [
+				{
+					"item_a": {
+						"item": "minecraft:emerald",
+						"count": 10
+					},
+					"item_b": {
+						"item": "minecraft:diamond",
+						"count": 1
+					}
+				},
+				{
+					"item_a": {
+						"item": "minecraft:diamond",
+						"count": 1
+					},
+					"item_b": {
+						"item": "minecraft:emerald",
+						"count": 64
+					}
+				},
+				{
+					"item_a": {
+						"item": "minecraft:gold_ingot",
+						"count": 5
+					},
+					"item_b": {
+						"item": "minecraft:emerald",
+						"count": 1
+					}
+				},
+				{
+					"item_a": {
+						"item": "minecraft:iron_ingot",
+						"count": 15
+					},
+					"item_b": {
+						"item": "minecraft:emerald",
+						"count": 1
+					}
+				}
+			]
+		},
+		{
+			"tier": 1,
+			"trades": [
+				{
+					"item_a": {
+						"item": "minecraft:emerald",
+						"count": 30
+					},
+					"item_b": {
+						"item": "minecraft:netherite_ingot",
+						"count": 1
+					}
+				},
+				{
+					"item_a": {
+						"item": "minecraft:copper_ingot",
+						"count": 20
+					},
+					"item_b": {
+						"item": "minecraft:emerald",
+						"count": 2
+					}
+				}
+			]
+		}
+	]
+}

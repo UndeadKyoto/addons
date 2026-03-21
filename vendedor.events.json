@@ -1,0 +1,58 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dk:vendedor"
+		},
+		"events": {
+			"my_addon:open_shop_event": {
+				"sequence": [
+					{
+						"run_command": {
+							"command": "dialogue open @s @s dk:vendedor_shop"
+						}
+					}
+				]
+			},
+			"dk:as_adult": {
+				"add": {
+					"component_groups": [
+						"dk:vendedor_adult"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"dk:vendedor_baby",
+						"dk:vendedor_jockey"
+					]
+				}
+			},
+			"dk:as_baby": {
+				"add": {
+					"component_groups": [
+						"dk:vendedor_baby"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"dk:vendedor_adult",
+						"dk:vendedor_jockey"
+					]
+				}
+			},
+			"dk:as_jockey": {
+				"add": {
+					"component_groups": [
+						"dk:vendedor_baby",
+						"dk:vendedor_jockey"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"dk:vendedor_adult"
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "Add-on com um NPC Vendedor customizado com sistema de comércio, diálogos e loot.",
+		"name": "§6Vendedor DK§r - Mod de NPC",
+		"uuid": "f847a8c5-d4e1-4b9c-a2f6-1e8d3c7b5a9f",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"min_engine_version": [
+			1,
+			19,
+			0
+		]
+	},
+	"modules": [
+		{
+			"description": "Comportamento do NPC Vendedor",
+			"type": "behavior",
+			"uuid": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "b26e4d4a-b3b9-4a58-9352-e96f229e8a87",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
